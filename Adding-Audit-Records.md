@@ -7,11 +7,11 @@ You can add records using several convenient methods.
 
 ---
 
-## 1 📂 From the Entity List
+## From the Entity List or Click the Add button
 
-1. In the **Entity List** on the left panel, locate the entity you want to review.  
-2. Left-click the entity and a dialog will appear allowing you to enter one or more **record IDs (GUIDs)**. 
-   One GUID per line. 
+1. In the **Entity List** on the left panel(1-, locate the entity you want to review.  Or click the Add button(2).
+2. A dialog will appear allowing you to enter one or more **record IDs (GUIDs)**.  
+One GUID per line. 
 3. Click **OK** to confirm and load those records for audit review.
 
 ![Add from Entity List](https://2.gravatar.com/userimage/273497248/8dcdfb97fcf8bc4ab87162fee85e59a1?size=800)

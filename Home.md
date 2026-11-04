@@ -1,48 +1,31 @@
-# 👓 Audit Goggles
+# 🧰 Formula81 XrmToolBox Tools
 
-**Audit Goggles** is an [XrmToolBox](https://www.xrmtoolbox.com) tool designed to make it easier to **review and analyze audit history** in Microsoft Power Platform **Dataverse** environments.
-
-It provides an intuitive user interface for loading, filtering, and exploring **audit records** and **entity changes**, helping you quickly understand what changed, when, and by whom.
+Welcome! This wiki documents the Formula81 tools for [XrmToolBox](https://www.xrmtoolbox.com), built to make working with Microsoft Power Platform **Dataverse** quicker and clearer.
 
 ---
 
-## ⚙️ Overview
+## 👓 Audit Goggles
 
-Audit Goggles allows you to:
+Review and analyze **audit history** across up to 100 records at once: see what changed, when, and by whom.
 
-- Add **Audit Records** for entities you want to review.  
-- Load **Entity Audits** for those records.  
-- Sort, filter, and customize displayed audit data.  
-- Integrate with **FetchXML Builder** for advanced record selection.
-
----
-
-## 🧩 Entity Audit Behavior
-
-Depending on the entity’s audit configuration in Dataverse, Audit Goggles will show different levels of detail:
-
-### 🟢 Audit-Enabled Entities
-- Audit data is displayed for all **Audit-Enabled attributes** (fields).  
-- You can see a full history of changes, including **who** made them and **when**.
-
-### ⚪ Non–Audit-Enabled Entities
-- Only basic audit events are available:
-  - A **Create** operation on the record’s **Created On** date.  
-  - An **Update** operation on the record’s **Modified On** date.  
-- No field-level change details will be shown.
+- [**Audit Goggles**](Audit-Goggles): overview and how auditing affects what you see
+- [**Adding Audit Records**](Audit-Goggles-Adding-Audit-Records): choose the records to review
+- [**Loading Entity Audits**](Audit-Goggles-Loading-Entity-Audits): load, sort, filter and pick columns
 
 ---
 
-## 🚀 Getting Started
+## 🔎 Meta Scanner
 
-1. Add Audit Records using the [**Adding Audit Records**](Adding-Audit-Records) feature.  
-2. Load the corresponding audit data using [**Loading Entity Audits**](Loading-Entity-Audits).  
-3. Use filters, sorting, and column selection to refine your view.
+Browse and search **Dataverse metadata** the friendly way: find any table, column, choice or relationship fast.
+
+- [**Meta Scanner**](Meta-Scanner): overview and getting started
+- [**Browsing Tables**](Meta-Scanner-Browsing-Tables): the table list, table details and every tab
+- [**Scanning Metadata**](Meta-Scanner-Scanning-Metadata): search all tables, columns and choice values at once
 
 ---
 
-## 🧠 Tip
+## 📦 Installation
 
-If you’re not seeing detailed audit history, verify that:
-- The **entity** is enabled for auditing.  
-- The specific **attributes** you want to track are also audit-enabled in Dataverse.
+1. Open **XrmToolBox**.
+2. Go to **Tools → Plugins** and search for **Audit Goggles** or **Meta Scanner**.
+3. Install the tool and connect to an environment.
